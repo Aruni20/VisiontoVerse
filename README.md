@@ -2,6 +2,10 @@
 
 A **Bidirectional Multimodal Retrieval-Augmented Generation (RAG)** system that transforms epic text into visual storytelling and interprets mythological images into authenticated narratives using a shared knowledge base grounded in Indian epics.
 
+Deployment-: https://visiontoverse.streamlit.app/
+
+Demo-: https://drive.google.com/file/d/1buxRwn0CSJUd9Bjlmq7uSWBL_mYtfrt9/view
+
 ## 📚 Complete Documentation
 
 For detailed technical documentation, architecture, workflow, and cultural preservation philosophy, see:
